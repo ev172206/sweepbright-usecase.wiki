@@ -1,2 +1,2 @@
-Here's the visual to help explain the issue #2943 encountered by the client.
+Here's the visual to help explain where the client encountered the issue #2943.
 <img width="757" alt="Screenshot 2023-10-26 at 13 30 51" src="https://github.com/ev172206/sweepbright-usecase/assets/74660634/b623e914-65b4-4106-9178-c24cae4ec96c">
